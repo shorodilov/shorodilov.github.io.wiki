@@ -1,0 +1,14 @@
+### Temporary files template
+/temp/
+/tmp/
+### IDE configs template
+/.vscode/*
+/.idea/*
+
+# Shared file scopes
+#!/.idea/scopes
+# Shared inspection profiles
+#!/.idea/inspectionProfiles
+
+# Local History for Visual Studio Code
+.history/
